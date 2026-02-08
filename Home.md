@@ -1,4 +1,4 @@
-[3O]|CAR|[Home]
+[[3O]] [CAR]] Home
 ```cpp
 typedef   int8_t  i8;
 typedef  uint8_t  u8;
